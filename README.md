@@ -1,4 +1,4 @@
-# Very Remittance - Cross-Border Remittance Service
+# Yobo - Cross-Border Remittance Service
 
 A decentralized cross-border remittance application built on VeryChain using React and Vite.
 
